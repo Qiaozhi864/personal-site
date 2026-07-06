@@ -50,14 +50,14 @@
 | **漏写实习经历和 Vibe Coding 历程** | 对话中补充后 AI 即时更新页面内容和数据结构。 |
 | **中文标点不够统一** | AI 批量替换全站中文逗号、句号为英文标点。 |
 | **Vue 项目初始化繁琐** | AI 直接生成所有配置文件，本地只需 `npm install && npm run dev`。 |
-| **Chrome 扩展/VM 环境不稳定导致无法通过浏览器自动化部署** | 改为提供手动部署命令，用户在终端执行。 |
+| **Chrome 扩展/VM 环境不稳定导致无法通过浏览器自动化部署** | 改为提供手动部署命令, 用户在终端执行. |
 
 ---
 
 ## 5. 最终网站链接
 
-- **GitHub 仓库**：https://github.com/[你的用户名]/personal-site
-- **线上访问地址**：https://[你的用户名].github.io/personal-site/
+- **GitHub 仓库**：https://github.com/Qiaozhi864/personal-site
+- **线上访问地址**：https://Qiaozhi864.github.io/personal-site/
 
 （部署完成后请替换为实际可访问的 URL）
 
